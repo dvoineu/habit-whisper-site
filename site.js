@@ -11,8 +11,8 @@
     store('hw-theme', next);
   });
 
-  // Normalize 2-language pages when hw-lang holds a locale from /whats-new/ (es-MX, pt-BR, de, fr-FR).
-  if (root.dataset.multilang !== '6' && root.dataset.lang !== 'ru' && root.dataset.lang !== 'en') {
+  // Normalize 2-language pages when hw-lang holds a locale from /whats-new/ (16 languages).
+  if (!root.dataset.multilang && root.dataset.lang !== 'ru' && root.dataset.lang !== 'en') {
     root.dataset.lang = 'en';
     root.lang = 'en';
   }

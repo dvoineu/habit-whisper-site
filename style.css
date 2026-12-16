@@ -550,10 +550,10 @@ section{scroll-margin-top:80px}
   .lab-card,.roadmap-grid,.article-grid{grid-template-columns:1fr}
 }
 
-/* Branded 6-language select (progressive enhancement with appearance: base-select) */
+/* Branded 16-language select (progressive enhancement with appearance: base-select) */
 .lang-select{
   border:1px solid var(--line);background:var(--card);color:var(--ink);
-  height:36px;padding:0 12px;border-radius:999px;font:inherit;font-size:.82rem;font-weight:700;
+  height:36px;max-inline-size:196px;padding:0 12px;border-radius:999px;font:inherit;font-size:.82rem;font-weight:700;
   cursor:pointer;line-height:1;
 }
 @supports (appearance:base-select){
@@ -564,6 +564,7 @@ section{scroll-margin-top:80px}
   .lang-select::picker(select){
     margin-block-start:6px;padding:6px;border:1px solid var(--line);border-radius:16px;
     background:var(--card);color:var(--ink);box-shadow:0 18px 40px -20px rgba(0,0,0,.45);
+    max-block-size:min(420px,65dvh);overflow-y:auto;
   }
   .lang-select option{padding:8px 12px;border-radius:10px;font-weight:650;cursor:pointer}
   .lang-select option:hover,.lang-select option:focus-visible{background:var(--bg-2)}
@@ -579,7 +580,7 @@ section{scroll-margin-top:80px}
 .release-pill:hover{border-color:var(--accent);transform:translateY(-1px)}
 .release-pill b{background:var(--accent);color:#fff;font-size:.72rem;font-weight:800;padding:2px 8px;border-radius:999px;letter-spacing:.04em}
 
-/* What's New 1.1 release guide */
+/* What's New release guide */
 .wn-hero{position:relative;padding:56px 0 48px;overflow:hidden}
 .wn-hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
 .wn-hero h1{margin-top:16px;font-size:clamp(2.3rem,4.8vw,3.9rem)}
